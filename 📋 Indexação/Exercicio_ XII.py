@@ -1,0 +1,15 @@
+print("Título: Indexação.")
+print('')
+print("Enunciado: Reorganize o código para produzir a saída persiga seus sonhos com cada palavra em uma nova linha.")
+print('')
+print("Resolução:")
+print('')
+print("print(words[2])")
+print('print(words[0])')
+print('print(words[1])')
+print("")
+
+words = ['Your', 'Dreams', 'Chase']
+print(words[2])
+print(words[0])
+print(words[1])
